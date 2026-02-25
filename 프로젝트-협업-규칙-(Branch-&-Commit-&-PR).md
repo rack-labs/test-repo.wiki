@@ -14,7 +14,30 @@
 | **release** | 배포 전 최종 테스트 및 버그 수정 브랜치 | develop |
 | **hotfix** | 배포 후 발생한 긴급 버그 수정 브랜치 | main |
 
-### 1-2. 브랜치 작성 규칙 (Naming Convention)
+### 이슈 작명 규칙
+
+기본 형식
+
+[Type] 작업 범위 또는 기능 요약
+
+예시
+[Feature] 로그인 API 연동 구현
+[Fix] 상품 상세 수량 버튼 disabled 오류 수정
+
+Type 표준 정의 (대문자 통일)
+
+Feature 새로운 기능 추가
+Fix 버그 수정
+Refactor 코드 구조 개선 (기능 변화 없음)
+Chore 설정, 환경, 정리 작업
+Docs 문서 수정
+Test 테스트 코드 추가/수정
+CI CI/CD 설정 변경
+Hotfix 긴급 배포 수정
+
+※ FEAT / feat / Feat 혼용 금지 → Feature로 통일
+
+### 1-3. 브랜치 작명 규칙 (Naming Convention)
 
 브랜치 이름은 **`<브랜치 타입>/<이슈 번호 또는 작업 내용>`** 형식을 따른다.
 
